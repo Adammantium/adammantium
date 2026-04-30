@@ -12,10 +12,10 @@
 
 ### About
 
-I build reliable products end to end, with a strong bias for maintainable systems and polished developer experience.
+I like to code some stuff in my free time. I've also been known to like cookies. 🍪
 
 - ⌗ **Experience** · 10+ years coding stuff
-- ⟳ **Learning** · Rust, product strategy, and better DX tooling
+- ⟳ **Learning** · Cool Stuff. It just needs to be interesting.
 
 ### Stack
 
@@ -46,8 +46,6 @@ I build reliable products end to end, with a strong bias for maintainable system
 <img height="165" src="https://github-readme-stats.vercel.app/api?username=Adammantium&show_icons=true&theme=nord&include_all_commits=true&count_private=true&hide_border=true" alt="Adammantium stats"/> <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Adammantium&layout=compact&langs_count=8&theme=nord&hide_border=true" alt="Adammantium top languages"/>
 
 </div>
-
-> "I like to code some stuff in my free time. I've also been known to like cookies. 🍪"
 
 ---
 
